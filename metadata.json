@@ -1,0 +1,9 @@
+{
+  "name": "Copy of Web Screen Recorder",
+  "description": "A web-based screen recording application similar to ScreenRec, allowing you to capture your screen, webcam, and microphone. Save recordings locally and take instant screenshots.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "display-capture"
+  ]
+}
